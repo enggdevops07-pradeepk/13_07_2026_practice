@@ -9,3 +9,9 @@ resource "azurerm_resource_group" "rg2" {
     location = "westus"
   
 }
+
+resource "azurerm_resource_group" "rg4" {
+    name = "rg-practice4"
+    location = "westus"
+  
+}
